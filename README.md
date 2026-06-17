@@ -1,7 +1,6 @@
 # Shiny Shapefile Dashboard
 
-An interactive R Shiny dashboard for visualizing and exploring multiple shapefiles from the Gulf of California region.
-
+An interactive R Shiny dashboard for visualizing and exploring multiple shapefiles that served as input into the Gulf of California Atlantis ecosystem model.
 ## Features
 
 - **Interactive Map Visualization**: View all shapefiles on an interactive Leaflet map
@@ -18,18 +17,31 @@ The dashboard includes the following shapefile categories:
 1. **Comunidades pesqueras** (Fishing Communities)
 2. **Habitats biogénicos** (Biogenic Habitats)
    - Coral reefs
+   - Black coral
    - Rhodolith beds
+   - Coastal wetlands
    - Seagrass meadows
-   - Grouped USV data
+   - Mangroves
 3. **Habitats físicos** (Physical Habitats)
-4. **Polígonos de conservación y batimetría** (Conservation Polygons and Bathymetry)
-   - Protected natural areas
-   - Atlantis model polygons
-   - POEM zones
+   - Rocky reefs
+   - Bathymetry
+   - Hydrologic basins
+   - Islands
+   - Marine geomorphology
+   - Seamounts
+4. **Regionalización** (Management areas)
+   - Natural Protected Protected Areas
+   - Voluntary areas for conservation
+   - Northern Gulf of California Atlantis model polygons
+   - Proposed polygon for the Atlantis-Gulf of California model
+   - Program for Ecological Marine Management (Programa de Ordenamiento Ecologico Marino del Golfo de California (POEM)) 
    - Vaquita refuge
-   - Bathymetry data
-5. **Zonas de pesca** (Fishing Zones)
-   - Multiple research study areas
+   - Ocean Health Index for the Gulf of California areas
+   - Priority marine regions
+   
+5. **Zonas de pesca** (Fishery Zones)
+   - Fishery zones from multiple research studies
+   - Fisheries refuges
 
 ## Installation
 

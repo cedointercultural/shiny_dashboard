@@ -5,9 +5,13 @@
             "ascending": true
         },
         {
+            "columnIndex": 3,
+            "ascending": false
+        },
+        {
             "columnIndex": 4,
             "ascending": false
         }
     ],
-    "path": "~/shiny_dashboard"
+    "path": "~/shiny_dashboard/shapefiles/Capas finales/Zonas de pesca"
 }
